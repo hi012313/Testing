@@ -1,0 +1,6 @@
+{
+  "name": "Strike 2045",
+  "description": "A modernized 1945 vertical arcade fighter shooter with playable F-22, Su-57, F-16, and Eurofighter jets, multi-stage theaters, and massive B-52, B-2, and Tu-160 bomber bosses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
